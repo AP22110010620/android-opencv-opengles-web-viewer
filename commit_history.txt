@@ -1,0 +1,11 @@
+Suggested commit history (apply in order)
+1. init: create android studio skeleton and project files
+2. feat(camera): add Camera2 capture + TextureView preview
+3. chore(native): add JNI boilerplate and CMake setup
+4. feat(opencv): integrate OpenCV, add grayscale processing
+5. feat(renderer): add OpenGL ES renderer and texture upload
+6. feat(processing): add Canny edge detection + UI toggle
+7. feat(web): add web-viewer (TypeScript) and sample processed frame
+8. docs: add README, screenshots placeholders and build instructions
+9. perf: minor JNI buffer handling improvements
+10. test: add sample screenshots and GIFs
